@@ -1,16 +1,17 @@
 {
-  "latest_version_code": 1091,
+  "latest_version_code": 1094,
   "latest_version_name": "1.0",
   "apk_name": "FilmCam.apk",
   "apk_bytes": 42824893,
-  "apk_sha256": "94d24d8869dbbd7b3e16ea2a6fcbcb62d2f51deaf941e5e293c291d91d4ca7b6",
-  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1091/FilmCam.apk",
+  "apk_sha256": "b43e8c5008c9e104c80f2fd81de18a8f71e743eedb6767e377b0a349c244f120",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1094/FilmCam.apk",
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-06 03:05:00 +08:00",
+  "updated_at": "2026-12-06 03:20:00 +08:00",
   "notes": [
-    "更新检查加破缓存参数：发版后立即能收到提示（修复上一版仍显示「已是最新」）",
-    "应用内更新：胶卷架三条杠 → 更新，App 内直接下载安装",
+    "胶卷架右上角三条杠与菜单「更新」一行同时显示红点",
+    "装上新包后启动立即重查更新，不再被上一版 30 分钟节流挡住",
+    "更新公告源改为 raw 优先、jsDelivr 兜底",
     "发布包三层加密（资源 GCM 容器 / R8 加固 / 签名自校验）"
   ]
 }
