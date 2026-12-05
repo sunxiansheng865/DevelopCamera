@@ -1,0 +1,15 @@
+{
+  "latest_version_code": 1087,
+  "latest_version_name": "6.0-dev",
+  "apk_name": "FilmCam.apk",
+  "apk_bytes": 43717627,
+  "apk_sha256": "9bc7c18dc173c57664bac2c7dcf0b4d656ebd204e0d06e300353a7a6d96bd9a1",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/latest/download/FilmCam.apk",
+  "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
+  "channel": "stable",
+  "updated_at": "2026-12-06 02:31:22 +08:00",
+  "notes": [
+    "新增应用内更新：首页右上角检查新版本，App 内直接下载安装",
+    "取景页若干细节修复"
+  ]
+}
