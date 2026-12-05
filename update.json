@@ -1,15 +1,16 @@
 {
-  "latest_version_code": 1087,
-  "latest_version_name": "6.0-dev",
+  "latest_version_code": 1090,
+  "latest_version_name": "1.0",
   "apk_name": "FilmCam.apk",
-  "apk_bytes": 43717627,
-  "apk_sha256": "9bc7c18dc173c57664bac2c7dcf0b4d656ebd204e0d06e300353a7a6d96bd9a1",
+  "apk_bytes": 42824893,
+  "apk_sha256": "5a988527859de9370880ef49655cd092a7705d7fd20c567f7e525b999918a4f3",
   "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/latest/download/FilmCam.apk",
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-06 02:31:22 +08:00",
+  "updated_at": "2026-12-06 02:52:00 +08:00",
   "notes": [
-    "新增应用内更新：首页右上角检查新版本，App 内直接下载安装",
-    "取景页若干细节修复"
+    "应用内更新：首页三条杠 → 更新，App 内直接下载安装",
+    "发布包改为三层加密（资源 GCM 容器 / R8 加固 / 签名自校验）",
+    "修复更新服务组件被 R8 改名导致启动闪退"
   ]
 }
