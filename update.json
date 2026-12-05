@@ -1,17 +1,17 @@
 {
-  "latest_version_code": 1094,
+  "latest_version_code": 1096,
   "latest_version_name": "1.0",
   "apk_name": "FilmCam.apk",
   "apk_bytes": 42824893,
-  "apk_sha256": "b43e8c5008c9e104c80f2fd81de18a8f71e743eedb6767e377b0a349c244f120",
-  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1094/FilmCam.apk",
+  "apk_sha256": "903ac495b4eda529020bcd3bf5ec9485f4dc59d6ce139e22d1ce61814ab061f2",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1096/FilmCam.apk",
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-06 03:20:00 +08:00",
+  "updated_at": "2026-12-06 03:36:00 +08:00",
   "notes": [
-    "胶卷架右上角三条杠与菜单「更新」一行同时显示红点",
+    "未装新版前，更新弹窗与三条杠、菜单「更新」红点一直存在，重启不再消失",
+    "启动定序改为 ①探针自匹配 → ②更新自检；已匹配过的机器跳过 8 次试 open",
     "装上新包后启动立即重查更新，不再被上一版 30 分钟节流挡住",
-    "更新公告源改为 raw 优先、jsDelivr 兜底",
     "发布包三层加密（资源 GCM 容器 / R8 加固 / 签名自校验）"
   ]
 }
