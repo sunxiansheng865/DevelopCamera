@@ -1,18 +1,17 @@
 {
-  "latest_version_code": 1099,
-  "latest_version_name": "1.0",
+  "latest_version_code": 1148,
+  "latest_version_name": "1.5",
   "apk_name": "FilmCam.apk",
-  "apk_bytes": 42824893,
-  "apk_sha256": "c939623c33ae035fe6b8d3e78396ee570a395900dd53a4582bf9f786838ec7bb",
-  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1099/FilmCam.apk",
+  "apk_bytes": 42943740,
+  "apk_sha256": "262debf5b1e6e4136309dd1148bbde2cb48b4a67c35c1a753852089963b31acc",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1148/FilmCam.apk",
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-06 03:52:00 +08:00",
+  "updated_at": "2026-12-06 23:06:00 +08:00",
   "notes": [
-    "启动顺序改为 ①探针自匹配 → ②更新自检；探针匹配过的机器不再重复试开 8 个镜头，启动直进自检",
-    "未装新版前，更新弹窗与三条杠、菜单「更新」红点一直存在，重启 App 不再消失",
-    "更新说明按条折行显示，中文长句不再被截断在半句",
-    "更新检查同时拉两个公告源，取版本号最大的那份，CDN 落后不再误判为最新",
-    "发布包三层加密（资源 GCM 容器 / R8 加固 / 签名自校验）"
+    "修复多帧合成帧对齐不准确问题",
+    "修复HDR帧对齐不准确问题",
+    "优化OIS原生防抖调用",
+    "新增“日志”功能，可一键生成错误报告"
   ]
 }
