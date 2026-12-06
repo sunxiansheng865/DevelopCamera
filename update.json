@@ -1,10 +1,10 @@
 {
-  "latest_version_code": 1155,
+  "latest_version_code": 1156,
   "latest_version_name": "1.5",
   "apk_name": "FilmCam.apk",
   "apk_bytes": 42947836,
-  "apk_sha256": "232638d6b4f58707cf49d1ed182f8b0a86a1f84f511e88a5eb144e2bdd5863e0",
-  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1155/FilmCam.apk",
+  "apk_sha256": "c2b2fffcbdc313ab76d9903be35f36a27709adb4b51a6cd79d96245d9fd9be61",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1156/FilmCam.apk",
   "apk_mirror": [
     "https://ghfast.top/",
     "https://gh-proxy.com/",
@@ -12,11 +12,12 @@
   ],
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-07 00:22:00 +08:00",
+  "updated_at": "2026-12-07 00:30:00 +08:00",
   "notes": [
-    "修复App启动时的更新自检不生效（冷启动必定检查一次）",
-    "更新检查三源并发，不再被最慢的一条拖住",
-    "更新下载全程走镜像，1MB小块抢占+6线程，只在镜像全挂时才走官方直链",
-    "其余与 build-1154 一致"
+    "修复多帧合成帧对齐不准确问题",
+    "修复HDR帧对齐不准确问题",
+    "优化OIS原生防抖调用",
+    "优化更新下载器，更新镜像多源+断点续传，优化下载速度",
+    "新增“日志”功能，可一键生成错误报告"
   ]
 }
