@@ -1,10 +1,10 @@
 {
-  "latest_version_code": 1150,
+  "latest_version_code": 1152,
   "latest_version_name": "1.5",
   "apk_name": "FilmCam.apk",
-  "apk_bytes": 42943740,
-  "apk_sha256": "1e999fe03c3bbb65c821d8937be78fac8e41644373010065297f6b8b8ace0e6b",
-  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1150/FilmCam.apk",
+  "apk_bytes": 42947836,
+  "apk_sha256": "a465edf9dd68deffbf6bfe8b9c8e1815a2ae68fee357a1208ac77c3ee578821b",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1152/FilmCam.apk",
   "apk_mirror": [
     "https://ghfast.top/",
     "https://gh-proxy.com/",
@@ -12,9 +12,11 @@
   ],
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-06 23:46:00 +08:00",
+  "updated_at": "2026-12-06 23:59:00 +08:00",
   "notes": [
-    "更新下载改为多源 + 断点续传，一源断了自动换源接着下",
+    "下载通道重写：镜像优先 + 四线程分段并发，官方源只做兜底",
+    "单源中断自动换源、进度落盘，杀掉重进可接着下",
+    "更新检查新增 api.github.com 通道，公告读取更稳",
     "修复多帧合成帧对齐不准确问题",
     "修复HDR帧对齐不准确问题",
     "优化OIS原生防抖调用",
