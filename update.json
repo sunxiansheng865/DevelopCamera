@@ -1,10 +1,10 @@
 {
-  "latest_version_code": 1156,
+  "latest_version_code": 1464,
   "latest_version_name": "1.5",
   "apk_name": "FilmCam.apk",
-  "apk_bytes": 42947836,
-  "apk_sha256": "c2b2fffcbdc313ab76d9903be35f36a27709adb4b51a6cd79d96245d9fd9be61",
-  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1156/FilmCam.apk",
+  "apk_bytes": 43054332,
+  "apk_sha256": "16da5d1a12e5bd5d99cc3a8e0e036d2593c866c4b28ef4232cb243c39a481316",
+  "apk_url": "https://github.com/sunxiansheng865/DevelopCamera/releases/download/build-1464/FilmCam.apk",
   "apk_mirror": [
     "https://ghfast.top/",
     "https://gh-proxy.com/",
@@ -12,12 +12,21 @@
   ],
   "page_url": "https://github.com/sunxiansheng865/DevelopCamera/releases",
   "channel": "stable",
-  "updated_at": "2026-12-07 00:30:00 +08:00",
+  "updated_at": "2026-12-11 20:26:00 +08:00",
   "notes": [
-    "修复多帧合成帧对齐不准确问题",
-    "修复HDR帧对齐不准确问题",
-    "优化OIS原生防抖调用",
-    "优化更新下载器，更新镜像多源+断点续传，优化下载速度",
-    "新增“日志”功能，可一键生成错误报告"
+    "新增拜耳四相位超分混合变焦焦段支持",
+    "新增HDR+拍摄（原HDR改为UltraHDR，但不建议开启，开启后会降低胶片质感）",
+    "新增全局HDR色彩显示支持",
+    "新增自研RAW域Magic Balance（魔法平衡）模型，优化多摄色彩一致性",
+    "新增自动白平衡开关",
+    "优化多帧合成，改用ZSL 环形帧动态获取",
+    "优化多帧对齐",
+    "优化显影高光表现，修复过曝丢失细节",
+    "优化“影调”高光和阴影功能调节",
+    "优化发光模型显示效果",
+    "优化发光模型范围数值",
+    "优化相册帧率，优化相册卡顿",
+    "优化全模型改为RGB16位深合成",
+    "优化测光模式"
   ]
 }
